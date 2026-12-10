@@ -17,7 +17,7 @@ Eight minimal, single-responsibility TypeScript packages. Zero cross-package dep
 | [aiecsjs](https://github.com/islumina/aiecsjs) | Archetype ECS · TypedArray SoA · SAB-ready snapshot transport | [![npm](https://img.shields.io/npm/v/aiecsjs?style=flat-square&color=4f46e5&labelColor=1e1b4b&label=npm)](https://www.npmjs.com/package/aiecsjs) |
 | [aifsmjs](https://github.com/islumina/aifsmjs) | Deterministic FSM · definition–implementation split · replay | [![npm](https://img.shields.io/npm/v/aifsmjs?style=flat-square&color=4f46e5&labelColor=1e1b4b&label=npm)](https://www.npmjs.com/package/aifsmjs) |
 | [aispritejs](https://github.com/islumina/aispritejs) | Input-driven 2D sprite animation · renderer-agnostic | [![npm](https://img.shields.io/npm/v/aispritejs?style=flat-square&color=4f46e5&labelColor=1e1b4b&label=npm)](https://www.npmjs.com/package/aispritejs) |
-| [aiaudiojs](https://github.com/islumina/aiaudiojs) | Thin Web Audio shell over Howler.js (`howler` peer) · crossfade · AbortSignal · dispose | [![npm](https://img.shields.io/npm/v/aiaudiojs?style=flat-square&color=4f46e5&labelColor=1e1b4b&label=npm)](https://www.npmjs.com/package/aiaudiojs) |
+| [aiaudiojs](https://github.com/islumina/aiaudiojs) | Thin Web Audio shell over Howler.js (`howler@2.2.4` peer) · crossfade · AbortSignal · dispose | [![npm](https://img.shields.io/npm/v/aiaudiojs?style=flat-square&color=4f46e5&labelColor=1e1b4b&label=npm)](https://www.npmjs.com/package/aiaudiojs) |
 | [aieventjs](https://github.com/islumina/aieventjs) | Typed event emitter · AbortSignal · wildcard · Mitt-shaped | [![npm](https://img.shields.io/npm/v/aieventjs?style=flat-square&color=4f46e5&labelColor=1e1b4b&label=npm)](https://www.npmjs.com/package/aieventjs) |
 | [aiquadtreejs](https://github.com/islumina/aiquadtreejs) | 2D quadtree collision broadphase · per-frame rebuild | [![npm](https://img.shields.io/npm/v/aiquadtreejs?style=flat-square&color=4f46e5&labelColor=1e1b4b&label=npm)](https://www.npmjs.com/package/aiquadtreejs) |
 | [aipooljs](https://github.com/islumina/aipooljs) | Object pool · fixed-size default · configurable overflow · double-release detection | [![npm](https://img.shields.io/npm/v/aipooljs?style=flat-square&color=4f46e5&labelColor=1e1b4b&label=npm)](https://www.npmjs.com/package/aipooljs) |
@@ -25,12 +25,12 @@ Eight minimal, single-responsibility TypeScript packages. Zero cross-package dep
 
 ## Tools & AI Context
 
-- **[aisprite-studio](https://github.com/islumina/aisprite-studio)** — Sprite atlas generation, QA, and packing toolkit with a PixiJS + ai\*js web editor and local MCP server for AI agents.
+- **[aisprite-studio](https://github.com/islumina/aisprite-studio)** — Sprite atlas generation (4K whole-animation rows, native transparent RGBA PNG + chroma-key fallback), deterministic QA, and WebP packing toolkit with a PixiJS + ai\*js web editor and local MCP server.
 - **[Sprite Playground](https://islumina.org/playground/)** — Hosted read-only web editor demo of AI Sprite Studio.
 - **[/llms.txt](https://islumina.org/llms.txt)** — Machine-readable ecosystem index and package reference links for AI coding agents.
 
 ---
 
 <p align="center">
-  <a href="https://islumina.org">islumina.org</a> &nbsp;·&nbsp; <a href="https://islumina.org/playground/">Playground</a> &nbsp;·&nbsp; <a href="https://islumina.org/llms.txt">llms.txt</a> &nbsp;·&nbsp; MIT &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; Browser / Node / Bun / Deno / WebView
+  <a href="https://islumina.org">islumina.org</a> &nbsp;·&nbsp; <a href="https://islumina.org/playground/">Playground</a> &nbsp;·&nbsp; <a href="https://islumina.org/llms.txt">llms.txt</a> &nbsp;·&nbsp; MIT &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; Browser / Node ≥22 / Bun / Deno / WebView
 </p>

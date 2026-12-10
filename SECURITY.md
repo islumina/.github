@@ -2,11 +2,11 @@
 
 ## Supported Versions
 
-Security fixes are applied to the latest minor release of each published `ai*js` package (currently `0.6.x`) and the `main` branch of `aisprite-studio` and `officalsite`.
+Security fixes are applied to the latest minor release of each published `ai*js` package (currently `0.7.x`) and the `main` branch of `aisprite-studio` and `officalsite`.
 
 | Repository | Supported |
 |------------|-----------|
-| `aiecsjs`, `aispritejs`, `aiaudiojs`, `aieventjs`, `aifsmjs`, `aiquadtreejs`, `aipooljs`, `aibridgejs` | Latest `0.6.x` release |
+| `aiecsjs`, `aispritejs`, `aiaudiojs`, `aieventjs`, `aifsmjs`, `aiquadtreejs`, `aipooljs`, `aibridgejs` | Latest `0.7.x` release |
 | `aisprite-studio`, `officalsite` | `main` branch |
 
 ## Reporting a Vulnerability
