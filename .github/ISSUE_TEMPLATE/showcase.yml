@@ -1,0 +1,76 @@
+name: Showcase submission
+description: Submit a game, editor, or interactive demo built with ai*js packages for islumina.org/showcase/
+title: "[Showcase]: "
+labels:
+  - showcase
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submit a project built with the ai*js packages to be listed on [islumina.org/showcase/](https://islumina.org/showcase/).
+        Projects must be live or publicly accessible (playable build, hosted tool, or source repository).
+
+  - type: input
+    id: title
+    attributes:
+      label: Project name
+      description: The display title for your project (English and/or Traditional Chinese).
+      placeholder: "e.g. Starlight Shmup"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Category
+      description: Which section of the Showcase fits best?
+      options:
+        - game
+        - editor
+        - demo
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: A one-sentence description of what the project does and how it uses ai*js.
+      placeholder: "A bullet-hell shooter using aiecsjs for entities, aiquadtreejs for broadphase collision, and aipooljs for projectiles."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: packages
+    attributes:
+      label: ai*js packages used
+      description: Select every Islumina package your project directly uses.
+      options:
+        - label: aiecsjs
+        - label: aispritejs
+        - label: aiaudiojs
+        - label: aieventjs
+        - label: aifsmjs
+        - label: aiquadtreejs
+        - label: aipooljs
+        - label: aibridgejs
+
+  - type: textarea
+    id: links
+    attributes:
+      label: Links
+      description: One or more public URLs to play, open, or inspect the source code.
+      placeholder: |
+        Play: https://example.com
+        Source: https://github.com/owner/repo
+    validations:
+      required: true
+
+  - type: input
+    id: image
+    attributes:
+      label: Cover image URL (optional)
+      description: Optional 16:9 screenshot or cover image URL.
+      placeholder: "https://..."
+    validations:
+      required: false

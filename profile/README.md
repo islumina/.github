@@ -14,17 +14,23 @@ Eight minimal, single-responsibility TypeScript packages. Zero cross-package dep
 
 | Package | Role |  |
 |---------|------|---|
-| [aiecsjs](https://www.npmjs.com/package/aiecsjs) | Archetype ECS · TypedArray SoA · SAB-ready snapshot transport | [![npm](https://img.shields.io/npm/v/aiecsjs?style=flat-square&color=4f46e5&labelColor=1e1b4b&label=npm)](https://www.npmjs.com/package/aiecsjs) |
-| [aifsmjs](https://www.npmjs.com/package/aifsmjs) | Deterministic FSM · definition–implementation split · replay | [![npm](https://img.shields.io/npm/v/aifsmjs?style=flat-square&color=4f46e5&labelColor=1e1b4b&label=npm)](https://www.npmjs.com/package/aifsmjs) |
-| [aispritejs](https://www.npmjs.com/package/aispritejs) | Input-driven 2D sprite animation · renderer-agnostic | [![npm](https://img.shields.io/npm/v/aispritejs?style=flat-square&color=4f46e5&labelColor=1e1b4b&label=npm)](https://www.npmjs.com/package/aispritejs) |
-| [aiaudiojs](https://www.npmjs.com/package/aiaudiojs) | Thin Web Audio shell · crossfade · AbortSignal · dispose | [![npm](https://img.shields.io/npm/v/aiaudiojs?style=flat-square&color=4f46e5&labelColor=1e1b4b&label=npm)](https://www.npmjs.com/package/aiaudiojs) |
-| [aieventjs](https://www.npmjs.com/package/aieventjs) | Typed event emitter · AbortSignal · wildcard · Mitt-shaped | [![npm](https://img.shields.io/npm/v/aieventjs?style=flat-square&color=4f46e5&labelColor=1e1b4b&label=npm)](https://www.npmjs.com/package/aieventjs) |
-| [aiquadtreejs](https://www.npmjs.com/package/aiquadtreejs) | 2D quadtree collision broadphase · per-frame rebuild | [![npm](https://img.shields.io/npm/v/aiquadtreejs?style=flat-square&color=4f46e5&labelColor=1e1b4b&label=npm)](https://www.npmjs.com/package/aiquadtreejs) |
-| [aipooljs](https://www.npmjs.com/package/aipooljs) | Fixed-size object pool · fail-fast · double-release detection | [![npm](https://img.shields.io/npm/v/aipooljs?style=flat-square&color=4f46e5&labelColor=1e1b4b&label=npm)](https://www.npmjs.com/package/aipooljs) |
-| [aibridgejs](https://www.npmjs.com/package/aibridgejs) | Transport-agnostic bridge · iframe · Flutter WebView · custom adapters | [![npm](https://img.shields.io/npm/v/aibridgejs?style=flat-square&color=4f46e5&labelColor=1e1b4b&label=npm)](https://www.npmjs.com/package/aibridgejs) |
+| [aiecsjs](https://github.com/islumina/aiecsjs) | Archetype ECS · TypedArray SoA · SAB-ready snapshot transport | [![npm](https://img.shields.io/npm/v/aiecsjs?style=flat-square&color=4f46e5&labelColor=1e1b4b&label=npm)](https://www.npmjs.com/package/aiecsjs) |
+| [aifsmjs](https://github.com/islumina/aifsmjs) | Deterministic FSM · definition–implementation split · replay | [![npm](https://img.shields.io/npm/v/aifsmjs?style=flat-square&color=4f46e5&labelColor=1e1b4b&label=npm)](https://www.npmjs.com/package/aifsmjs) |
+| [aispritejs](https://github.com/islumina/aispritejs) | Input-driven 2D sprite animation · renderer-agnostic | [![npm](https://img.shields.io/npm/v/aispritejs?style=flat-square&color=4f46e5&labelColor=1e1b4b&label=npm)](https://www.npmjs.com/package/aispritejs) |
+| [aiaudiojs](https://github.com/islumina/aiaudiojs) | Thin Web Audio shell over Howler.js (`howler` peer) · crossfade · AbortSignal · dispose | [![npm](https://img.shields.io/npm/v/aiaudiojs?style=flat-square&color=4f46e5&labelColor=1e1b4b&label=npm)](https://www.npmjs.com/package/aiaudiojs) |
+| [aieventjs](https://github.com/islumina/aieventjs) | Typed event emitter · AbortSignal · wildcard · Mitt-shaped | [![npm](https://img.shields.io/npm/v/aieventjs?style=flat-square&color=4f46e5&labelColor=1e1b4b&label=npm)](https://www.npmjs.com/package/aieventjs) |
+| [aiquadtreejs](https://github.com/islumina/aiquadtreejs) | 2D quadtree collision broadphase · per-frame rebuild | [![npm](https://img.shields.io/npm/v/aiquadtreejs?style=flat-square&color=4f46e5&labelColor=1e1b4b&label=npm)](https://www.npmjs.com/package/aiquadtreejs) |
+| [aipooljs](https://github.com/islumina/aipooljs) | Object pool · fixed-size default · configurable overflow · double-release detection | [![npm](https://img.shields.io/npm/v/aipooljs?style=flat-square&color=4f46e5&labelColor=1e1b4b&label=npm)](https://www.npmjs.com/package/aipooljs) |
+| [aibridgejs](https://github.com/islumina/aibridgejs) | Transport-agnostic bridge · iframe · Flutter WebView · custom adapters | [![npm](https://img.shields.io/npm/v/aibridgejs?style=flat-square&color=4f46e5&labelColor=1e1b4b&label=npm)](https://www.npmjs.com/package/aibridgejs) |
+
+## Tools & AI Context
+
+- **[aisprite-studio](https://github.com/islumina/aisprite-studio)** — Sprite atlas generation, QA, and packing toolkit with a PixiJS + ai\*js web editor and local MCP server for AI agents.
+- **[Sprite Playground](https://islumina.org/playground/)** — Hosted read-only web editor demo of AI Sprite Studio.
+- **[/llms.txt](https://islumina.org/llms.txt)** — Machine-readable ecosystem index and package reference links for AI coding agents.
 
 ---
 
 <p align="center">
-  <a href="https://islumina.org">islumina.org</a> &nbsp;·&nbsp; MIT &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; Browser / Node / Bun / Deno / WebView / Worker
+  <a href="https://islumina.org">islumina.org</a> &nbsp;·&nbsp; <a href="https://islumina.org/playground/">Playground</a> &nbsp;·&nbsp; <a href="https://islumina.org/llms.txt">llms.txt</a> &nbsp;·&nbsp; MIT &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; Browser / Node / Bun / Deno / WebView
 </p>
