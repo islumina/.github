@@ -25,8 +25,8 @@ Eight minimal, single-responsibility TypeScript packages. Zero cross-package dep
 
 ## Tools & AI Context
 
-- **[aisprite-studio](https://github.com/islumina/aisprite-studio)** — Sprite atlas generation (4K whole-animation rows, native transparent RGBA PNG + chroma-key fallback), deterministic QA, and WebP packing toolkit with a PixiJS + ai\*js web editor and local MCP server.
-- **[Sprite Playground](https://islumina.org/playground/)** — Hosted read-only web editor demo of AI Sprite Studio.
+- **[aisprite-studio](https://github.com/islumina/aisprite-studio)** — Pure-JS sprite atlas generation (4K whole-animation rows, native transparent RGBA PNG + chroma-key fallback), deterministic QA, and WebP packing toolkit running in both Browser Web Workers and a zero-Python Node.js MCP server.
+- **[Sprite Playground](https://islumina.org/playground/)** — Hosted PixiJS + ai\*js web editor with an in-browser 4K row cutter, QA scorer, and native WebP spritesheet packer.
 - **[/llms.txt](https://islumina.org/llms.txt)** — Machine-readable ecosystem index and package reference links for AI coding agents.
 
 ---
