@@ -9,6 +9,7 @@ body:
       value: |
         Submit a project built with the ai*js packages to be listed on [islumina.org/showcase/](https://islumina.org/showcase/).
         Projects must be live or publicly accessible (playable build, hosted tool, or source repository).
+        Submissions are collected in [islumina/.github](https://github.com/islumina/.github/issues/new?template=showcase.yml); if you opened this form from another repository, please use that link.
 
   - type: input
     id: title

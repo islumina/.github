@@ -1,8 +1,10 @@
-blank_issues_enabled: false
+# Every islumina repository without its own .github/ISSUE_TEMPLATE inherits this file and
+# showcase.yml. Keep blank issues enabled: they are the only way to report a bug there.
+blank_issues_enabled: true
 contact_links:
-  - name: Bug report or feature request for an ai*js package or AI Sprite Studio
+  - name: Find the repository for a bug report or feature request
     url: https://github.com/orgs/islumina/repositories
-    about: Open an issue directly on the specific package repository (aiecsjs, aispritejs, aiaudiojs, aieventjs, aifsmjs, aiquadtreejs, aipooljs, aibridgejs, or aisprite-studio).
+    about: Already in the right repository? Open a blank issue. Otherwise pick the package or aisprite-studio from this list and open the issue there.
   - name: Security vulnerability report (private)
     url: https://github.com/islumina/.github/security/advisories/new
     about: Report a security issue privately instead of opening a public issue.

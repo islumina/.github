@@ -10,9 +10,9 @@
 
 ## Packages
 
-Eight minimal, single-responsibility TypeScript packages. Zero cross-package dependencies — compose only what you need.
+Eight minimal, single-responsibility TypeScript packages for browser and game runtimes. Zero cross-package dependencies — compose only what you need.
 
-| Package | Role |  |
+| Package | Role | npm |
 |---------|------|---|
 | [aiecsjs](https://github.com/islumina/aiecsjs) | Archetype ECS · TypedArray SoA · SAB-ready snapshot transport | [![npm](https://img.shields.io/npm/v/aiecsjs?style=flat-square&color=4f46e5&labelColor=1e1b4b&label=npm)](https://www.npmjs.com/package/aiecsjs) |
 | [aifsmjs](https://github.com/islumina/aifsmjs) | Deterministic FSM · definition–implementation split · replay | [![npm](https://img.shields.io/npm/v/aifsmjs?style=flat-square&color=4f46e5&labelColor=1e1b4b&label=npm)](https://www.npmjs.com/package/aifsmjs) |
@@ -26,11 +26,12 @@ Eight minimal, single-responsibility TypeScript packages. Zero cross-package dep
 ## Tools & AI Context
 
 - **[aisprite-studio](https://github.com/islumina/aisprite-studio)** — Pure-JS sprite atlas generation (4K whole-animation rows, native transparent RGBA PNG + chroma-key fallback), deterministic QA, and WebP packing toolkit running in both Browser Web Workers and a zero-Python Node.js MCP server.
-- **[Sprite Playground](https://islumina.org/playground/)** — Hosted PixiJS + ai\*js web editor with an in-browser 4K row cutter, QA scorer, and native WebP spritesheet packer.
+- **[Sprite Playground](https://islumina.org/en/playground/)** — Hosted PixiJS + ai\*js web editor with an in-browser 4K row cutter, QA scorer, and native WebP spritesheet packer.
+- **[Showcase](https://islumina.org/en/showcase/)** — Editor and interactive demos built with the packages. [Submit a project](https://github.com/islumina/.github/issues/new?template=showcase.yml).
 - **[/llms.txt](https://islumina.org/llms.txt)** — Machine-readable ecosystem index and package reference links for AI coding agents.
 
 ---
 
 <p align="center">
-  <a href="https://islumina.org">islumina.org</a> &nbsp;·&nbsp; <a href="https://islumina.org/playground/">Playground</a> &nbsp;·&nbsp; <a href="https://islumina.org/llms.txt">llms.txt</a> &nbsp;·&nbsp; MIT &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; Browser / Node ≥22 / Bun / Deno / WebView
+  <a href="https://islumina.org/en/">islumina.org</a> &nbsp;·&nbsp; <a href="https://islumina.org/en/playground/">Playground</a> &nbsp;·&nbsp; <a href="https://islumina.org/llms.txt">llms.txt</a> &nbsp;·&nbsp; MIT &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; Browser / Node ≥22 / Bun / Deno / WebView
 </p>
