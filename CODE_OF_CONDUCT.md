@@ -36,7 +36,7 @@ This Code of Conduct applies within all community spaces across the `islumina` G
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behaviour may be reported to the `islumina` organisation maintainers via GitHub (for example, by opening a private report or contacting the organisation owners through `https://github.com/islumina`). All complaints will be reviewed and investigated promptly and fairly.
+Instances of abusive, harassing, or otherwise unacceptable behaviour may be reported to the project maintainers through GitHub: open the menu on the issue, pull request, or comment, choose **Report content**, then **Report to repository admins**. If that option is not shown, or the report concerns a maintainer, [report it to GitHub Support](https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam). All complaints sent to the maintainers will be reviewed and investigated promptly and fairly.
 
 All project maintainers are obligated to respect the privacy and security of the reporter of any incident.
 

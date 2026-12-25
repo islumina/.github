@@ -2,12 +2,13 @@
 
 ## Supported Versions
 
-Security fixes are applied to the latest minor release of each published `ai*js` package (currently `0.7.x`) and the `main` branch of `aisprite-studio` and `officalsite`.
+Security fixes are applied to the latest published minor release line of each `ai*js` package, the `main` branch of `aisprite-studio`, and the live [islumina.org](https://islumina.org) site.
 
-| Repository | Supported |
-|------------|-----------|
-| `aiecsjs`, `aispritejs`, `aiaudiojs`, `aieventjs`, `aifsmjs`, `aiquadtreejs`, `aipooljs`, `aibridgejs` | Latest `0.7.x` release |
-| `aisprite-studio`, `officalsite` | `main` branch |
+| Project | Supported |
+|---------|-----------|
+| `aiecsjs`, `aispritejs`, `aiaudiojs`, `aieventjs`, `aifsmjs`, `aiquadtreejs`, `aipooljs`, `aibridgejs` | Latest minor release line on npm |
+| `aisprite-studio` | `main` branch |
+| [islumina.org](https://islumina.org) | Live site |
 
 ## Reporting a Vulnerability
 
@@ -17,7 +18,7 @@ Instead, report vulnerabilities privately through GitHub's Private Vulnerability
 
 `https://github.com/islumina/<repository>/security/advisories/new`
 
-If the report spans multiple repositories or you are unsure which repository applies, open a private security advisory on [`islumina/.github`](https://github.com/islumina/.github/security/advisories/new).
+If the report concerns islumina.org, spans multiple repositories, or you are unsure which repository applies, open a private security advisory on [`islumina/.github`](https://github.com/islumina/.github/security/advisories/new).
 
 Please include:
 
